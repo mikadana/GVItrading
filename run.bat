@@ -5,5 +5,5 @@ echo ===============================================
 echo.
 echo Starting application...
 echo.
-streamlit run app.py
+python -m streamlit run app.py
 pause
